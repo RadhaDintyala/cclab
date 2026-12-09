@@ -13,7 +13,7 @@ def info():
     return jsonify({
         "course": "Cloud Computing",
         "service": "Flask Web Service",
-        "status": "Web service running successfully on Replit!"
+        "status": "Web service running successfully on Online Web Hosting!"
     })
 
 if __name__ == '__main__':
